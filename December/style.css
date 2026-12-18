@@ -26,14 +26,23 @@ li {
   color: white;
 }
 .header {
-  height: 400px;
   background-color: rgb(7, 7, 85);
   color: white;
   text-align: center;
 }
+.hero {
+  background-image: url(./image/cover.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: rgb(255, 255, 255);
+  height: 400px;
+}
 .tittle {
+  padding: 20px;
   padding-top: 120px;
   line-height: 35px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 .about,
@@ -71,7 +80,7 @@ h3 {
 }
 
 .values {
- line-height: 25px;
+  line-height: 25px;
 }
 
 .footer {
